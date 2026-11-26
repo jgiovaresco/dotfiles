@@ -79,7 +79,7 @@
 
 [pull]
 
-    rebase = preserve
+	rebase = merges
 
 [status]
 
