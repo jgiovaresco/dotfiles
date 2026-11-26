@@ -6,7 +6,6 @@ tap "atlassian/homebrew-acli"
 
 brew "acli"
 brew "autojump"
-brew "azure-cli"
 brew "bat"
 brew "bats-core"
 brew "circleci"
